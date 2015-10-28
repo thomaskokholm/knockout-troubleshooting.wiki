@@ -1,1 +1,1 @@
-Knockout Troubleshooting by Thomas Kokholm
+Knockout Troubleshooting by [Thomas Kokholm](http://www.kokholm.org)Thomas Kokholm
